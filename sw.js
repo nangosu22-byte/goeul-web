@@ -1,4 +1,4 @@
-const NAME = 'goeul-0.15.3-mvynbnyl';
+const NAME = 'goeul-0.15.3-myb4w29t';
 const FILES = [
  "./",
  "apple-touch-icon.png",
